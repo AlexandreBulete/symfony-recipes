@@ -1,0 +1,29 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-menu-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddMenuBundle\\DddMenuBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/menu.yaml": {
+                    "contents": [
+                        "# Back-office actions of the menus beyond Sylius' own routes (starting a",
+                        "# translation). The CRUD routes come from the bundle's #[AsResource].",
+                        "menu:",
+                        "    resource: '@DddMenuBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "6893f31b8a72e142c964c498e9bce3ed6c0dd876"
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-page-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddPageBundle\\DddPageBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/page.yaml": {
+                    "contents": [
+                        "# Back-office actions of the pages beyond Sylius' own routes (starting a",
+                        "# translation). The CRUD routes come from the bundle's #[AsResource].",
+                        "page:",
+                        "    resource: '@DddPageBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "a5e8dff53d7326774389944b5d56d8a4ed8aa2eb"
+        }
+    }
+}

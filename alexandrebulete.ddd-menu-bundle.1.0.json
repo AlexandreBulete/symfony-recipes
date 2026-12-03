@@ -1,0 +1,15 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-menu-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddMenuBundle\\DddMenuBundle": [
+                        "all"
+                    ]
+                }
+            },
+            "files": [],
+            "ref": "83e8d9938724d5cc8177ddcb09b61d183816ee51"
+        }
+    }
+}
