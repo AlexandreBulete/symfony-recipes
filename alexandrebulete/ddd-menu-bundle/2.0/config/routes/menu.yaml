@@ -1,0 +1,4 @@
+# Back-office actions of the menus beyond Sylius' own routes (starting a
+# translation). The CRUD routes come from the bundle's #[AsResource].
+menu:
+    resource: '@DddMenuBundle/config/routes.php'
