@@ -15,7 +15,7 @@ script in any bundle, nothing to wire by hand.
 | ddd-activity-bundle | 1.0 | registers the bundle |
 | ddd-notification-bundle | 1.0 | registers the bundle |
 | ddd-scheduler-bundle | 1.0 | registers the bundle |
-| ddd-blog-bundle | 1.0 | registers the bundle |
+| ddd-blog-bundle | 1.0, 2.0 | registers the bundle; 2.0: `config/routes/blog.yaml` (back-office translation actions) |
 | ddd-media-bundle | 1.0 | registers the bundle (LiipImagine and Flysystem come with their own recipes) |
 | ddd-contact-bundle | 1.0 | registers the bundle |
 | ddd-page-bundle | 1.0, 2.0 | registers the bundle; 2.0: `config/routes/page.yaml` (back-office translation action) |

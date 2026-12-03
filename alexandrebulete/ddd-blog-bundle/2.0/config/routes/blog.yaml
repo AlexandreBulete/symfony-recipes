@@ -1,0 +1,4 @@
+# Back-office actions of the blog beyond Sylius' own routes (starting a
+# translation). The CRUD routes come from the bundle's #[AsResource].
+blog:
+    resource: '@DddBlogBundle/config/routes.php'
