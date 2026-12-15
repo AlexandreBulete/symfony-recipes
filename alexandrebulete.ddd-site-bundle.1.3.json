@@ -1,0 +1,70 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-site-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddSiteBundle\\DddSiteBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/ddd_site.yaml": {
+                    "contents": [
+                        "# What the site says about itself: name, tagline and logo, its fields and the",
+                        "# texts around its content, per language, edited in the back office and",
+                        "# printed from the Twig global `site` (site.name, site.texts.homeIntro\u2026).",
+                        "ddd_site:",
+                        "    # A public site out of the box, with a plain theme. Override its",
+                        "    # templates one by one under the `DddSite` Twig namespace:",
+                        "    #   twig: { paths: { '%kernel.project_dir%/templates/ddd_site': DddSite } }",
+                        "    #   templates/ddd_site/theme/layout.html.twig, home.html.twig\u2026",
+                        "    public:",
+                        "        enabled: true",
+                        "        # paths: { blog: blog, category: category, contact: contact }",
+                        "",
+                        "    # The back-office sections the fields and texts go into.",
+                        "    sections:",
+                        "        home: ddd_site.theme.section.home",
+                        "        contact: ddd_site.theme.section.contact",
+                        "        seo: { label: ddd_site.theme.section.seo, column: side }",
+                        "        footer: { label: ddd_site.theme.section.footer, column: side }",
+                        "",
+                        "    # What else the site says about itself, the same in every language:",
+                        "    # site.fields.<name>.",
+                        "    # fields:",
+                        "    #     instagram: { label: Instagram, type: handle, host: instagram.com }",
+                        "",
+                        "    # The texts the default theme prints, written per language. `about` tells",
+                        "    # Claude what each one is for (MCP tool get_site_texts).",
+                        "    texts:",
+                        "        homeTitle: { label: ddd_site.theme.text.home_title, help: ddd_site.theme.text.home_title_help, about: \"the home page's headline (the site's name when empty)\", section: home, rows: 1, max: 120 }",
+                        "        homeIntro: { label: ddd_site.theme.text.home_intro, help: ddd_site.theme.text.home_intro_help, about: \"the paragraph under the home page's headline\", section: home, rows: 4 }",
+                        "        blogLead: { label: ddd_site.theme.text.blog_lead, help: ddd_site.theme.text.blog_lead_help, about: 'the paragraph at the top of the blog', section: home, rows: 3 }",
+                        "        contactLead: { label: ddd_site.theme.text.contact_lead, help: ddd_site.theme.text.contact_lead_help, about: 'the text above the contact form', section: contact, rows: 3 }",
+                        "        metaDescription: { label: ddd_site.theme.text.meta_description, help: ddd_site.theme.text.meta_description_help, about: 'the description for search engines, on pages without one of their own (about 160 characters)', section: seo, rows: 3, max: 300 }",
+                        "        footerText: { label: ddd_site.theme.text.footer_text, about: 'the line in the footer', section: footer, rows: 2 }",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/ddd_site.yaml": {
+                    "contents": [
+                        "# The default public site (ddd_site.public): home, pages, blog and contact,",
+                        "# each only when its package is installed, prefixed by language on a site in",
+                        "# several (/en/blog).",
+                        "ddd_site:",
+                        "    resource: .",
+                        "    type: ddd_site",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "2f19d243872fd7e227e572a73775a97b06bf9292"
+        }
+    }
+}

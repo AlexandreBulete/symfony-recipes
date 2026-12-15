@@ -1,0 +1,29 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-blog-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddBlogBundle\\DddBlogBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/blog.yaml": {
+                    "contents": [
+                        "# Back-office actions of the blog beyond Sylius' own routes (starting a",
+                        "# translation). The CRUD routes come from the bundle's #[AsResource].",
+                        "blog:",
+                        "    resource: '@DddBlogBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "d7a9ccdadfadd14e0488e21845d702163db86a7a"
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-seo-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddSeoBundle\\DddSeoBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/seo.yaml": {
+                    "contents": [
+                        "# /sitemap.xml and /robots.txt. The back-office screens come from the bundle's",
+                        "# #[AsResource] (Sylius).",
+                        "seo:",
+                        "    resource: '@DddSeoBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "9d80dd1542b2bacc334dfbcf7cb971036b9b681e"
+        }
+    }
+}

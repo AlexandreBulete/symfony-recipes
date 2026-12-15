@@ -1,0 +1,29 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-comment-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddCommentBundle\\DddCommentBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/comment.yaml": {
+                    "contents": [
+                        "# The back-office CRUD routes come from the bundle's #[AsResource] (Sylius).",
+                        "# This import is the bulk moderation action only.",
+                        "comment:",
+                        "    resource: '@DddCommentBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "921769dfda310539f83c7c40b95eba777e68126b"
+        }
+    }
+}
