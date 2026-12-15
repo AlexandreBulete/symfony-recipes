@@ -20,6 +20,11 @@ script in any bundle, nothing to wire by hand.
 | ddd-contact-bundle | 1.0 | registers the bundle |
 | ddd-page-bundle | 1.0, 2.0 | registers the bundle; 2.0: `config/routes/page.yaml` (back-office translation action) |
 | ddd-menu-bundle | 1.0, 2.0 | registers the bundle; 2.0: `config/routes/menu.yaml` (back-office translation action) |
+| ddd-seo-bundle | 1.0 | registers the bundle, `config/routes/seo.yaml` (sitemap, robots.txt) |
+| ddd-comment-bundle | 1.0 | registers the bundle, `config/routes/comment.yaml` (bulk moderation) |
+| ddd-antispam-bundle | 1.0 | registers the bundle |
+| ddd-mcp-bundle | 1.0 | registers the bundle (the `mcp` firewall stays in the application's security.yaml; symfony/mcp-bundle's recipe adds the routes) |
+| ddd-site-bundle | 1.3 | registers the bundle, `config/packages/ddd_site.yaml` (the default public site on, the texts its theme prints), `config/routes/ddd_site.yaml` |
 
 ## Scope
 
