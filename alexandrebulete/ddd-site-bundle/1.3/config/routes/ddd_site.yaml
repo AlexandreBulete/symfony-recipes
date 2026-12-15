@@ -1,0 +1,6 @@
+# The default public site (ddd_site.public): home, pages, blog and contact,
+# each only when its package is installed, prefixed by language on a site in
+# several (/en/blog).
+ddd_site:
+    resource: .
+    type: ddd_site
