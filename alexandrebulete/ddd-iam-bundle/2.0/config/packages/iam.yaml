@@ -8,6 +8,12 @@
 # Not IAM, so not here: phone, avatar, organisation. Those belong to a
 # companion aggregate in one of the project's contexts, keyed by UserId.
 iam:
+    api_tokens:
+        # An agent's token (an MCP connector) may never expire: revoked by
+        # hand rather than renewed every year. Dated tokens stay capped at a
+        # year. The bundle's default is false.
+        allow_non_expiring: true
+
     # password_policy:
     #     min_length: 12
     #     require_letters: true
