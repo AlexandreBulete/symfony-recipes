@@ -1,0 +1,5 @@
+# Back-office actions of the portfolio beyond Sylius' own routes (starting a
+# translation of a work or a category). The CRUD routes come from the
+# bundle's #[AsResource].
+portfolio:
+    resource: '@DddPortfolioBundle/config/routes.php'
