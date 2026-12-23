@@ -10,7 +10,7 @@ script in any bundle, nothing to wire by hand.
 | ddd-doctrine-bundle | 1.0 | registers the bundle |
 | ddd-apiplatform-bundle | 1.0 | registers the bundle |
 | ddd-sylius-bundle | 1.0 | registers the bundle |
-| ddd-iam-bundle | 2.0 | registers the bundle, `config/packages/iam.yaml`, `config/routes/iam.yaml` |
+| ddd-iam-bundle | 2.0 | registers the bundle, `config/packages/iam.yaml` (non-expiring API tokens allowed), `config/routes/iam.yaml` |
 | ddd-outbox-bundle | 1.0 | registers the bundle, `config/routes/outbox.yaml` |
 | ddd-activity-bundle | 1.0 | registers the bundle |
 | ddd-notification-bundle | 1.0 | registers the bundle |
