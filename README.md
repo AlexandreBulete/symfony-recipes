@@ -25,6 +25,7 @@ script in any bundle, nothing to wire by hand.
 | ddd-antispam-bundle | 1.0 | registers the bundle |
 | ddd-mcp-bundle | 1.0 | registers the bundle (the `mcp` firewall stays in the application's security.yaml; symfony/mcp-bundle's recipe adds the routes) |
 | ddd-site-bundle | 1.3 | registers the bundle, `config/packages/ddd_site.yaml` (the default public site on, the texts its theme prints), `config/routes/ddd_site.yaml` |
+| ddd-portfolio-bundle | 1.0 | registers the bundle, `config/routes/portfolio.yaml` (back-office translation actions) |
 
 ## Scope
 
