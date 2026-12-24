@@ -1,0 +1,13 @@
+{
+    "bundles": {
+        "AlexandreBulete\\DddStripeBridge\\DddStripeBridge": [
+            "all"
+        ]
+    },
+    "env": {
+        "#1": "Stripe secret key (sk_test_…, sk_live_…); empty: Stripe is not offered",
+        "STRIPE_SECRET_KEY": "",
+        "#2": "Signing secret of the webhook endpoint /payment/stripe/webhook (whsec_…)",
+        "STRIPE_WEBHOOK_SECRET": ""
+    }
+}
