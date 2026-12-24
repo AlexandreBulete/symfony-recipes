@@ -1,0 +1,16 @@
+{
+    "bundles": {
+        "AlexandreBulete\\DddPaymentBundle\\DddPaymentBundle": [
+            "all"
+        ]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "env": {
+        "#1": "Stripe secret key (sk_test_…, sk_live_…); empty: no online payment",
+        "STRIPE_SECRET_KEY": "",
+        "#2": "Signing secret of the webhook endpoint /payment/stripe/webhook (whsec_…)",
+        "STRIPE_WEBHOOK_SECRET": ""
+    }
+}
