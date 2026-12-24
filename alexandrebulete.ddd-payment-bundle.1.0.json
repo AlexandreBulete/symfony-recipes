@@ -1,0 +1,34 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-payment-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddPaymentBundle\\DddPaymentBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                },
+                "env": {
+                    "#1": "Stripe secret key (sk_test_\u2026, sk_live_\u2026); empty: no online payment",
+                    "STRIPE_SECRET_KEY": "",
+                    "#2": "Signing secret of the webhook endpoint /payment/stripe/webhook (whsec_\u2026)",
+                    "STRIPE_WEBHOOK_SECRET": ""
+                }
+            },
+            "files": {
+                "config/routes/payment.yaml": {
+                    "contents": [
+                        "# The payment provider's webhook. Sylius routes the back-office screens itself.",
+                        "payment:",
+                        "    resource: '@DddPaymentBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "cf26af1cfc6744cf0ef1ce12a051ebb0d34ee19e"
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-stripe-bridge": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddStripeBridge\\DddStripeBridge": [
+                        "all"
+                    ]
+                },
+                "env": {
+                    "#1": "Stripe secret key (sk_test_\u2026, sk_live_\u2026); empty: Stripe is not offered",
+                    "STRIPE_SECRET_KEY": "",
+                    "#2": "Signing secret of the webhook endpoint /payment/stripe/webhook (whsec_\u2026)",
+                    "STRIPE_WEBHOOK_SECRET": ""
+                }
+            },
+            "files": [],
+            "ref": "c5543113c63624953e91e00b96963d79f18b90ea"
+        }
+    }
+}

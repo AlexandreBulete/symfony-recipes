@@ -1,0 +1,15 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-antispam-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddAntispamBundle\\DddAntispamBundle": [
+                        "all"
+                    ]
+                }
+            },
+            "files": [],
+            "ref": "7517470e6e900c2ea526b717d9d3aa0cf7698337"
+        }
+    }
+}

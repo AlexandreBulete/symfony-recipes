@@ -1,0 +1,30 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-portfolio-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddPortfolioBundle\\DddPortfolioBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/portfolio.yaml": {
+                    "contents": [
+                        "# Back-office actions of the portfolio beyond Sylius' own routes (starting a",
+                        "# translation of a work or a category). The CRUD routes come from the",
+                        "# bundle's #[AsResource].",
+                        "portfolio:",
+                        "    resource: '@DddPortfolioBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "bc60f4776ca2185515a97500684504b95ba594b9"
+        }
+    }
+}

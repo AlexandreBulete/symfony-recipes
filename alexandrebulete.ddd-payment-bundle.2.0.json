@@ -1,0 +1,29 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-payment-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddPaymentBundle\\DddPaymentBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/routes/payment.yaml": {
+                    "contents": [
+                        "# Every payment method's webhook (/payment/{method}/webhook) and the refund",
+                        "# form of the back office. Sylius routes the other back-office screens itself.",
+                        "payment:",
+                        "    resource: '@DddPaymentBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "9bef5c311cbe69510517058c346152e298e22b9f"
+        }
+    }
+}

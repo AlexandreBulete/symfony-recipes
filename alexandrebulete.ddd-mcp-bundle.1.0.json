@@ -1,0 +1,15 @@
+{
+    "manifests": {
+        "alexandrebulete/ddd-mcp-bundle": {
+            "manifest": {
+                "bundles": {
+                    "AlexandreBulete\\DddMcpBundle\\DddMcpBundle": [
+                        "all"
+                    ]
+                }
+            },
+            "files": [],
+            "ref": "bd231222462a82e0a5cb6334974be42cf719456c"
+        }
+    }
+}
