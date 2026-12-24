@@ -1,0 +1,3 @@
+# The payment provider's webhook. Sylius routes the back-office screens itself.
+payment:
+    resource: '@DddPaymentBundle/config/routes.php'
