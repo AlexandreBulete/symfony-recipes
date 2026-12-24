@@ -1,0 +1,10 @@
+{
+    "bundles": {
+        "AlexandreBulete\\DddPaymentBundle\\DddPaymentBundle": [
+            "all"
+        ]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    }
+}

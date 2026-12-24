@@ -1,0 +1,4 @@
+# Every payment method's webhook (/payment/{method}/webhook) and the refund
+# form of the back office. Sylius routes the other back-office screens itself.
+payment:
+    resource: '@DddPaymentBundle/config/routes.php'
